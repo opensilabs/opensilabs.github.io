@@ -11,6 +11,8 @@ img: /assets/img/posts/2026-12-01-simuleval.png
 
 联合国开会时有同声传译：发言人话还没说完,译员已经开口,译文只比原声晚几秒钟。让机器做同样的事,就叫**同步翻译**。这篇 2020 年的论文不提出新的翻译模型,它做的事更基础,也更持久:给整个领域造了一把**统一的尺子**——一个叫 SimulEval 的开源评估工具包,自动模拟"边听边译"的全过程,同时量出一个系统的**翻译质量**和**延迟**,让所有人第一次能在同一条件下公平比成绩。它后来成为 IWSLT 2020 首届同步语音翻译评测的官方评估工具,至今仍是这个领域的标准考卷。
 
+**原论文**:Ma, X., Dousti, M. J., Wang, C., Gu, J., & Pino, J. (2020). *SimulEval: An Evaluation Toolkit for Simultaneous Translation*. EMNLP 2020 系统演示论文,第 144–150 页。预印本:[arXiv:2007.16193](https://arxiv.org/abs/2007.16193);代码:[facebookresearch/SimulEval](https://github.com/facebookresearch/SimulEval)。本文是对这篇论文的通俗解读。
+
 ## 先说清:同步翻译难在哪
 
 普通机器翻译是"离线"的:把整句话读完,再一口气译出来。同步翻译不行,它必须**边听边译**:原文还没说完,译文就要先出去。区别画出来就是这样:
